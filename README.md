@@ -25,6 +25,19 @@ flutter build apk --release
 
 The APK is written to `build/app/outputs/flutter-apk/app-release.apk`. Transfer it to an Android phone and open it to install **Digimon Keywords**. This project's release build uses the local debug signing key for testing.
 
+## Run on the web
+
+With Flutter and Google Chrome installed, run these commands from the project root. Flutter starts a local development server and opens the app in Chrome. See the [Flutter web setup guide](https://docs.flutter.dev/platform-integration/web/setup).
+
+```sh
+flutter pub get
+flutter run -d chrome
+```
+
+On Windows, use `flutter run -d edge` to open Microsoft Edge. For another browser, run `flutter run -d web-server` and open the URL printed in the terminal.
+
+To build a release for static hosting, run `flutter build web`. Serve the contents of `build/web/` together over HTTP. See the [Flutter web deployment guide](https://docs.flutter.dev/deployment/web).
+
 ## Run tests
 
 ```sh
